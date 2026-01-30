@@ -192,7 +192,7 @@ class CentralEmbedHandler {
                     ].join('\n'))
                     .setColor(embedColor)
                     .setFooter({ 
-                        text: `ไอคิว มิวสิค • ${statusText} • Developed TH`,
+                        text: `โซคิ้ว มิวสิค • ${statusText} • Developed TH`,
                         iconURL: this.client.user.displayAvatarURL()
                     })
                     .setTimestamp();
