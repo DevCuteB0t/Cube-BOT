@@ -25,7 +25,7 @@ class CentralEmbedHandler {
             const channel = await this.client.channels.fetch(channelId);
             
             const embed = new EmbedBuilder()
-            .setAuthor({ name: 'ไอคิวย์ มิวสิค', iconURL: 'https://cdn.discordapp.com/emojis/896724352949706762.gif', url: 'https://www.facebook.com/share/1Dg1UJB5hC/' })
+            .setAuthor({ name: 'โซคิ้ว มิวสิค', iconURL: 'https://cdn.discordapp.com/emojis/896724352949706762.gif', url: 'https://www.facebook.com/share/1Dg1UJB5hC/' })
                 .setDescription([
                     '',
                     '- เพียงแค่พิมพ์ **ชื่อเพลง** หรือ **ลิงก์ YouTube** เพื่อเริ่มเพลง!',
@@ -67,7 +67,7 @@ class CentralEmbedHandler {
                 )
                 .setImage('https://i.ibb.co/DDSdKy31/ezgif-8aec7517f2146d.gif')
                 .setFooter({ 
-                    text: 'ไอคิวย์ มิวสิค • Developed TH!',
+                    text: 'โซคิ้ว มิวสิค • Developed TH!',
                     iconURL: this.client.user.displayAvatarURL()
                 })
                 .setTimestamp();
@@ -211,7 +211,7 @@ class CentralEmbedHandler {
             } else {
                
                 embed = new EmbedBuilder()
-                .setAuthor({ name: 'ไอคิวย์ มิวสิค ศูนย์ควบคุม', iconURL: 'https://cdn.discordapp.com/emojis/896724352949706762.gif', url: 'https://www.facebook.com/share/1Dg1UJB5hC/' })
+                .setAuthor({ name: 'โซคิ้ว มิวสิค ศูนย์ควบคุม', iconURL: 'https://cdn.discordapp.com/emojis/896724352949706762.gif', url: 'https://www.facebook.com/share/1Dg1UJB5hC/' })
                 .setDescription([
                     '',
                     '- เพียงแค่พิมพ์ **ชื่อเพลง** หรือ **ลิงก์ YouTube** เพื่อเริ่มงานปาร์ตี้!',
@@ -253,7 +253,7 @@ class CentralEmbedHandler {
                 )
                 .setImage('https://i.ibb.co/DDSdKy31/ezgif-8aec7517f2146d.gif')
                 .setFooter({ 
-                    text: 'ไอคิวย์ มิวสิค • Developed TH!',
+                    text: 'โซคิ้ว มิวสิค • Developed TH!',
                     iconURL: this.client.user.displayAvatarURL()
                 })
                 .setTimestamp();
